@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pen and Puzzles | Books that do a job</title>
+<meta name="description" content="Pen and Puzzles publishes exam prep, HVAC field guides, large-print puzzles, workbooks and cozy mysteries. Every book links straight to its Amazon page.">
+<link rel="canonical" href="https://penandpuzzles.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pen and Puzzles | Books that do a job">
+<meta property="og:description" content="Pen and Puzzles publishes exam prep, HVAC field guides, large-print puzzles, workbooks and cozy mysteries. Every book links straight to its Amazon page.">
+<meta property="og:url" content="https://penandpuzzles.netlify.app/">
+<meta property="og:image" content="https://penandpuzzles.netlify.app/covers/B0HWJYRCJ7.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box}
+body{margin:0;background:#faf7f0}
+.pp{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#17181a;line-height:1.55;-webkit-font-smoothing:antialiased;text-align:left}
+.pp p{margin:0 0 12px}
+.pp-wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.pp-hero{padding:34px 0 24px;border-bottom:1px solid #e4dbcb}
+.pp-kicker{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#a8412a;font-weight:700;margin:0 0 12px}
+.pp-h1{font-family:Lora,Georgia,serif;font-size:clamp(32px,5.2vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px;font-weight:700}
+.pp-lead{font-size:clamp(15px,2.1vw,18px);line-height:1.5;color:#4f4c45;max-width:660px;margin:0 0 22px}
+.pp-btns{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.pp-btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid transparent;transition:opacity .15s}
+.pp-btn:hover{opacity:.85}
+.pp-btn-primary{background:#17181a;color:#fff}
+.pp-btn-ghost{border-color:#cfc4ae;color:#17181a}
+.pp-nav{display:flex;flex-wrap:wrap;gap:8px;padding:14px 0;border-bottom:1px solid #e4dbcb;scroll-margin-top:16px}
+.pp-nav a{flex:0 0 auto;font-size:13px;font-weight:600;color:#4f4c45;text-decoration:none;padding:7px 13px;border:1px solid #e0d6c4;border-radius:999px;white-space:nowrap;background:#fff}
+.pp-nav a:hover{background:#17181a;color:#fff;border-color:#17181a}
+.pp-sec{padding:34px 0 4px;scroll-margin-top:16px}
+.pp-sec h2{font-family:Lora,Georgia,serif;font-size:clamp(21px,3vw,26px);line-height:1.2;margin:0 0 6px;font-weight:700}
+.pp-lede{color:#5d5a52;font-size:15px;margin:0 0 20px;max-width:640px}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:20px}
+.pp-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e6ddcd;border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgba(23,24,26,.04);transition:box-shadow .15s}
+.pp-card:hover{box-shadow:0 6px 18px rgba(23,24,26,.09)}
+.pp-cover{display:block;background:#f1ece1;line-height:0}
+.pp-cover img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;background:#f1ece1;border:0;box-shadow:none;padding:0}
+.pp-info{display:flex;flex-direction:column;flex:1 1 auto;padding:14px 15px 16px}
+.pp-title{font-family:Lora,Georgia,serif;font-size:16.5px;line-height:1.28;font-weight:700;margin:0 0 5px}
+.pp-sub{font-size:12.5px;line-height:1.4;color:#6b675e;margin:0 0 9px}
+.pp-author{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#a8412a;font-weight:700;margin:0 0 9px}
+.pp-who{font-size:13.5px;line-height:1.5;color:#3f3d38;margin:0 0 12px}
+.pp-formats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.pp-badge{font-size:11.5px;font-weight:600;text-decoration:none;color:#3f3d38;border:1px solid #d8cdb8;border-radius:999px;padding:4px 11px;background:#faf7f0}
+.pp-badge:hover{background:#17181a;color:#fff;border-color:#17181a}
+.pp-cta{margin-top:auto;font-size:13.5px;font-weight:700;color:#a8412a;text-decoration:none}
+.pp-cta:hover{text-decoration:underline}
+.pp-blog{margin:44px 0 0;padding:24px;border-radius:14px;background:#17181a;color:#f6f1e7;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.pp-blog h2{font-family:Lora,Georgia,serif;font-size:20px;margin:0 0 6px;color:#fff}
+.pp-blog p{margin:0;font-size:14px;color:#cfc9bd;max-width:560px}
+.pp-blog .pp-btn{background:#f6f1e7;color:#17181a}
+.pp-foot{margin-top:34px;border-top:1px solid #e4dbcb;padding:24px 0 44px;font-size:13.5px;color:#5d5a52}
+.pp-foot p{max-width:760px}
+.pp-foot a{color:#a8412a}
+.pp-small{font-size:12px;color:#8a857a}
+@media(max-width:620px){
+.pp-wrap{padding:0 14px}
+.pp-hero{padding:22px 0 18px}
+.pp-sec{padding:26px 0 2px}
+.pp-grid{grid-template-columns:1fr;gap:14px}
+.pp-card{flex-direction:row}
+.pp-cover{flex:0 0 100px;width:100px;align-self:flex-start;background:none;margin:12px 0 12px 12px}
+.pp-cover img{aspect-ratio:2/3;height:auto;width:100%;object-fit:contain;border-radius:6px}
+.pp-info{padding:12px 13px 14px}
+.pp-title{font-size:15.5px}
+.pp-who{font-size:13px;margin-bottom:10px}
+.pp-blog{padding:20px;margin-top:30px}
+.pp-foot{padding-bottom:34px}
+}
+</style>
+</head>
+<body>
+<div class="pp"><div class="pp-wrap">
+<section class="pp-hero">
+<p class="pp-kicker">Pen and Puzzles</p>
+<h1 class="pp-h1">Books that do a job.</h1>
+<p class="pp-lead">Exam prep, trade guides, large-print puzzles, workbooks, and one bakery mystery. Independently published, in paperback and on Kindle.</p>
+<p class="pp-btns"><a class="pp-btn pp-btn-primary" href="#books">See the books</a><a class="pp-btn pp-btn-ghost" href="https://homefixsave.blogspot.com" target="_blank" rel="noopener">Home Fix &amp; Save</a></p>
+</section>
+<nav class="pp-nav" id="books"><a href="#exams">Exams &amp; Careers</a><a href="#hvac">HVAC &amp; Trades</a><a href="#puzzles">Puzzles &amp; Activity</a><a href="#fiction">Fiction</a><a href="#kids">Kids &amp; Learning</a><a href="#health">Health &amp; Everyday</a></nav>
+<section class="pp-sec" id="exams">
+<h2>Exams &amp; Careers</h2>
+<p class="pp-lede">Test prep built around the questions you will actually face, with every answer explained.</p>
+<div class="pp-grid"><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HX4HSWHN" target="_blank" rel="noopener"><img src="covers/B0HX4HSWHN.jpg" alt="Cover of Remote Pilot 107: Practice Exams 2027" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Remote Pilot 107: Practice Exams 2027</h3>
+<p class="pp-sub">520 FAA-Style Questions with Answers and Explanations</p>
+<p class="pp-author">Ansel Ridgeway</p>
+<p class="pp-who">For the FAA Part 107 drone certificate: 520 exam-style questions, every answer explained.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HX4HSWHN" target="_blank" rel="noopener">Kindle</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HX4HSWHN" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HX3FP5G7" target="_blank" rel="noopener"><img src="covers/B0HX3FP5G7.jpg" alt="Cover of ASVAB AFQT-Style Practice Book" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">ASVAB AFQT-Style Practice Book</h3>
+<p class="pp-sub">Arithmetic Reasoning &middot; Mathematics Knowledge</p>
+<p class="pp-author">Raymond Prescott</p>
+<p class="pp-who">For recruits drilling the two math sections of the AFQT, with a worked answer for every question.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HX3FP5G7" target="_blank" rel="noopener">Paperback</a><a class="pp-badge" href="https://www.amazon.com/dp/B0HX4MK91M" target="_blank" rel="noopener">Kindle</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HX3FP5G7" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HWLGFGGT" target="_blank" rel="noopener"><img src="covers/B0HWLGFGGT.jpg" alt="Cover of The Ham Test Book: Technician Class 2026–2030" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">The Ham Test Book: Technician Class 2026&ndash;2030</h3>
+<p class="pp-sub">All 409 Questions, Answered and Explained, Plus a 14-Day Study Plan</p>
+<p class="pp-author">Grant Merrick</p>
+<p class="pp-who">For a first ham radio license: the whole question pool explained, with a two-week plan and practice exams.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HWLGFGGT" target="_blank" rel="noopener">Kindle</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HWLGFGGT" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article></div>
+</section>
+<section class="pp-sec" id="hvac">
+<h2>HVAC &amp; Trades</h2>
+<p class="pp-lede">Field guides for the people who install and fix the equipment.</p>
+<div class="pp-grid"><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HV5PTZGW" target="_blank" rel="noopener"><img src="covers/B0HV5PTZGW.jpg" alt="Cover of Ductless Mini-Split Installation & Service Guide" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Ductless Mini-Split Installation &amp; Service Guide</h3>
+<p class="pp-sub">A Practical Field Guide</p>
+<p class="pp-author">Grant Merrick</p>
+<p class="pp-who">For installers and serious DIYers: charge weights, pressure and temperature tables, and service steps in one place.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HV5PTZGW" target="_blank" rel="noopener">Paperback</a><a class="pp-badge" href="https://www.amazon.com/dp/B0HTZS5VTF" target="_blank" rel="noopener">Kindle</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HV5PTZGW" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article></div>
+</section>
+<section class="pp-sec" id="puzzles">
+<h2>Puzzles &amp; Activity</h2>
+<p class="pp-lede">Large print, real grids, and one puzzle you work like a case file.</p>
+<div class="pp-grid"><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HWJYRCJ7" target="_blank" rel="noopener"><img src="covers/B0HWJYRCJ7.jpg" alt="Cover of The Big Print Crossword Book, Volume 1" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">The Big Print Crossword Book, Volume 1</h3>
+<p class="pp-sub">Large Print Crossword Puzzles for Adults and Seniors</p>
+<p class="pp-author">Gerald Pennistone</p>
+<p class="pp-who">100 friendly 15x15 puzzles with big grids and 14-point clues, for anyone tired of squinting.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HWJYRCJ7" target="_blank" rel="noopener">Paperback</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HWJYRCJ7" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HTPNGCKH" target="_blank" rel="noopener"><img src="covers/B0HTPNGCKH.jpg" alt="Cover of Large Print Cryptograms for Adults" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Large Print Cryptograms for Adults</h3>
+<p class="pp-sub">302 Code Puzzles with Quotes, Jokes and Fun Facts</p>
+<p class="pp-author">Gerald Pennistone</p>
+<p class="pp-who">302 cryptograms with the first letters already placed, so you are never staring at a blank grid.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HTPNGCKH" target="_blank" rel="noopener">Paperback</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HTPNGCKH" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HV52K44H" target="_blank" rel="noopener"><img src="covers/B0HV52K44H.jpg" alt="Cover of THE NINTH WARD" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">THE NINTH WARD</h3>
+<p class="pp-sub">12,000 Admissions. One Patient Who Never Left.</p>
+<p class="pp-author">Margery Dunmore</p>
+<p class="pp-who">A logic puzzle for adults: a 1953 hospital archive, 18 clues and 8 checkpoints, and one record that never closed.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HV52K44H" target="_blank" rel="noopener">Paperback</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HV52K44H" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HV1CWY4J" target="_blank" rel="noopener"><img src="covers/B0HV1CWY4J.jpg" alt="Cover of Sudoku Kids Arcade" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Sudoku Kids Arcade</h3>
+<p class="pp-sub">Sudoku for Kids Ages 8-12: 170 Puzzles</p>
+<p class="pp-author">Owen Pelham</p>
+<p class="pp-who">170 puzzles that climb from easy to hard, sized for kids who are ready for a real 9x9 grid.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HV1CWY4J" target="_blank" rel="noopener">Paperback</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HV1CWY4J" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article></div>
+</section>
+<section class="pp-sec" id="fiction">
+<h2>Fiction</h2>
+<p class="pp-lede">The first book in a new cozy mystery series.</p>
+<div class="pp-grid"><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HWYYBSFM" target="_blank" rel="noopener"><img src="covers/B0HWYYBSFM.jpg" alt="Cover of A Pinch of Ash" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">A Pinch of Ash</h3>
+<p class="pp-sub">A Steinway Street Bakery Cozy Mystery</p>
+<p class="pp-author">Nora Sayegh</p>
+<p class="pp-who">Nadia has run her father's bakery on Steinway Street for twenty years. Now she wants to know why the man upstairs is dead.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HWYYBSFM" target="_blank" rel="noopener">Kindle</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HWYYBSFM" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article></div>
+</section>
+<section class="pp-sec" id="kids">
+<h2>Kids &amp; Learning</h2>
+<p class="pp-lede">Workbooks for kids, and practice books for the adults helping them.</p>
+<div class="pp-grid"><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HTDZ85QN" target="_blank" rel="noopener"><img src="covers/B0HTDZ85QN.jpg" alt="Cover of Cursive Handwriting for Adults" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Cursive Handwriting for Adults</h3>
+<p class="pp-sub">A Calm 3-Step Practice Workbook: Letters, Words, Sentences</p>
+<p class="pp-author">Elise Thornwick</p>
+<p class="pp-who">Letters, then words, then sentences: a calm workbook for adults who want readable handwriting back.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HTDZ85QN" target="_blank" rel="noopener">Paperback</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HTDZ85QN" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HVYF7H2C" target="_blank" rel="noopener"><img src="covers/B0HVYF7H2C.jpg" alt="Cover of Say It. Hear It. Answer It." loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Say It. Hear It. Answer It.</h3>
+<p class="pp-sub">The other half of the conversation: what they say back, and what you say next</p>
+<p class="pp-author">Sylvia Renner</p>
+<p class="pp-who">Spanish for beginners built around the answer instead of the question, for adults who freeze when someone replies.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HVYF7H2C" target="_blank" rel="noopener">Paperback</a><a class="pp-badge" href="https://www.amazon.com/dp/B0HVBTRPVT" target="_blank" rel="noopener">Kindle</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HVYF7H2C" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article></div>
+</section>
+<section class="pp-sec" id="health">
+<h2>Health &amp; Everyday</h2>
+<p class="pp-lede">One page a week, kept in a form a doctor can read at a glance.</p>
+<div class="pp-grid"><article class="pp-card">
+<a class="pp-cover" href="https://www.amazon.com/dp/B0HT766PQT" target="_blank" rel="noopener"><img src="covers/B0HT766PQT.jpg" alt="Cover of Blood Pressure Log Book" loading="lazy" width="387" height="500"></a>
+<div class="pp-info">
+<h3 class="pp-title">Blood Pressure Log Book</h3>
+<p class="pp-sub">Large Print Daily Tracker, 2 Years, Morning and Evening Readings</p>
+<p class="pp-author">Adam Carter</p>
+<p class="pp-who">Two years of morning and evening readings, one page a week, with room for notes and doctor visits.</p>
+<p class="pp-formats"><a class="pp-badge" href="https://www.amazon.com/dp/B0HT766PQT" target="_blank" rel="noopener">Paperback</a></p>
+<a class="pp-cta" href="https://www.amazon.com/dp/B0HT766PQT" target="_blank" rel="noopener">View on Amazon &rarr;</a>
+</div>
+</article></div>
+</section>
+<section class="pp-blog">
+<div><h2>Home Fix &amp; Save</h2>
+<p>Our home repair blog: step-by-step guides on AC, plumbing, electrical and cutting the power bill. Free to read.</p></div>
+<a class="pp-btn" href="https://homefixsave.blogspot.com" target="_blank" rel="noopener">Read the blog</a>
+</section>
+<footer class="pp-foot">
+<p><strong>About Pen and Puzzles.</strong> We publish books we could not find on the shelf: clear test prep, field guides, big-print puzzles and workbooks. Every title here has its own Amazon page, where you can read the description, look inside, and see the current price.</p>
+<p><strong>Contact.</strong> Questions about a book, a bulk or classroom order, or a title you cannot find: <a href="mailto:theunsolvedtrail@gmail.com">theunsolvedtrail@gmail.com</a>.</p>
+<p class="pp-small">Prices and availability are set by Amazon and can change. Pen and Puzzles is the publisher of every book on this page.</p>
+</footer>
+</div></div>
+</body>
+</html>
